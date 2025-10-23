@@ -1,0 +1,72 @@
+# ===================================
+# Python
+# ===================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# ===================================
+# Django
+# ===================================
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+.env
+.env.*
+*.bak
+
+# ===================================
+# VSCode / IDEs
+# ===================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===================================
+# Docker
+# ===================================
+# Ignore local Docker files and volumes
+*.pid
+*.seed
+*.pid.lock
+*~ 
+docker-compose.override.yml
+docker-compose.debug.yml
+docker-compose.local.yml
+.env.docker
+.env.local
+
+# Prevent sensitive data from being committed
+secrets/
+postgres_data/
+**/migrations/__pycache__/
+**/migrations/*.pyc
+
+# ===================================
+# OS-specific
+# ===================================
+.DS_Store
+Thumbs.db
+
+# ===================================
+# Byte-compiled / cache
+# ===================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===================================
+# Coverage / testing
+# ===================================
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+htmlcov/
